@@ -1,0 +1,850 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>亮剑星云影院_高清影视在线_家庭影院观影体验</title>
+<meta name="description" content="亮剑星云影院是专注高清影视播放的平台，提供院线大片、经典剧集与纪录片，畅享家庭影院观影体验，稳定流畅、片源丰富。">
+<meta name="keywords" content="亮剑星云影院,高清影视在线,家庭影院,在线观影,影视点播">
+<meta name="theme-color" content="#0f2a4a">
+<meta property="og:title" content="亮剑星云影院_高清影视在线_家庭影院观影体验">
+<meta property="og:description" content="亮剑星云影院，专注高清影视播放，院线大片、经典剧集、纪录片一站畅享，打造家庭影院观影体验。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --primary:#12395f;
+  --primary-2:#1c5d96;
+  --accent:#e8702a;
+  --accent-2:#f59in;
+  --ink:#0f1c2b;
+  --ink-2:#33475c;
+  --muted:#6d8098;
+  --line:#dfe6ee;
+  --bg:#f4f7fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(18,57,95,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+button{font:inherit;cursor:pointer;}
+ul{list-style:none;padding:0;margin:0;}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 20px;}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:20px;min-height:66px;}
+.logo{
+  display:flex;align-items:center;gap:10px;
+  font-weight:800;font-size:1.15rem;letter-spacing:.5px;color:var(--primary);
+  white-space:nowrap;
+}
+.logo-mark{
+  width:32px;height:32px;border-radius:9px;
+  background:linear-gradient(135deg,var(--primary),var(--primary-2));
+  display:grid;place-items:center;color:#ffd9b8;font-size:.85rem;font-weight:800;
+  box-shadow:0 3px 10px rgba(18,57,95,.25);
+}
+.nav{display:flex;align-items:center;gap:4px;margin-left:auto;}
+.nav a{
+  padding:8px 12px;border-radius:9px;font-size:.94rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:#eaf1f8;color:var(--primary);outline:none;}
+.nav a:focus-visible{box-shadow:0 0 0 2px var(--primary-2);}
+.nav-toggle{
+  display:none;margin-left:auto;background:#eaf1f8;border:1px solid var(--line);
+  border-radius:10px;padding:8px 12px;color:var(--primary);font-weight:600;
+}
+@media (max-width:860px){
+  .nav-toggle{display:inline-flex;align-items:center;gap:6px;}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:stretch;gap:2px;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:10px 20px 16px;display:none;box-shadow:var(--shadow);
+  }
+  .nav.open{display:flex;}
+  .nav a{padding:11px 12px;font-size:1rem;}
+}
+
+/* Hero */
+.hero{
+  position:relative;color:#eaf2fb;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 82% 6%,rgba(232,112,42,.34),transparent 62%),
+    radial-gradient(700px 380px at 8% 92%,rgba(28,93,150,.45),transparent 60%),
+    linear-gradient(160deg,#0c2138 0%,#12395f 52%,#17497a 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:radial-gradient(rgba(255,255,255,.16) 1px,transparent 1px);
+  background-size:26px 26px;opacity:.35;pointer-events:none;
+}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;padding:64px 0 72px;}
+.hero h1{
+  font-size:clamp(1.7rem,4.4vw,2.8rem);line-height:1.28;margin:0 0 16px;font-weight:800;
+  letter-spacing:.5px;
+}
+.hero h1 em{font-style:normal;color:#ffb37a;}
+.hero p.lead{font-size:1.02rem;color:#c7d9ec;max-width:36em;margin:0 0 24px;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  padding:12px 22px;border-radius:12px;font-weight:700;font-size:.96rem;border:1px solid transparent;
+  transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--accent);color:#20140c;box-shadow:0 8px 22px rgba(232,112,42,.34);}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(232,112,42,.42);}
+.btn-ghost{background:rgba(255,255,255,.08);color:#eaf2fb;border-color:rgba(255,255,255,.32);}
+.btn-ghost:hover{background:rgba(255,255,255,.16);transform:translateY(-2px);}
+.btn:focus-visible{outline:2px solid #ffb37a;outline-offset:2px;}
+.hero-card{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);
+  border-radius:18px;padding:18px;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:12px;aspect-ratio:16/10;object-fit:cover;width:100%;}
+.hero-card figcaption{font-size:.82rem;color:#b9cde2;margin-top:10px;}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:16px;text-align:center;}
+.hero-stats b{display:block;font-size:1.2rem;color:#ffb37a;}
+.hero-stats span{font-size:.78rem;color:#b9cde2;}
+@media (max-width:900px){
+  .hero-inner{grid-template-columns:1fr;padding:44px 0 52px;gap:28px;}
+}
+
+/* Sections */
+section{padding:60px 0;}
+@media (max-width:768px){section{padding:44px 0;}}
+.sec-head{max-width:760px;margin-bottom:32px;}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:2px;color:var(--accent);
+  text-transform:uppercase;margin-bottom:8px;
+}
+h2{font-size:clamp(1.35rem,2.6vw,1.85rem);margin:0 0 12px;color:var(--primary);letter-spacing:.3px;}
+h3{font-size:1.1rem;margin:0 0 8px;color:var(--primary);}
+.sec-head p{color:var(--ink-2);margin:0;}
+.alt-bg{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+
+/* filters */
+.toolbar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:24px;}
+.chips{display:flex;flex-wrap:wrap;gap:8px;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:8px 16px;border-radius:999px;font-size:.88rem;transition:all .18s;
+}
+.chip:hover{border-color:var(--primary-2);color:var(--primary);}
+.chip.active{background:var(--primary);color:#fff;border-color:var(--primary);}
+.chip:focus-visible{outline:2px solid var(--primary-2);outline-offset:2px;}
+.search-box{position:relative;margin-left:auto;min-width:220px;flex:1 1 220px;max-width:320px;}
+.search-box input{
+  width:100%;padding:11px 14px;border-radius:11px;border:1px solid var(--line);
+  background:#fff;font-size:.92rem;color:var(--ink);
+}
+.search-box input:focus{outline:none;border-color:var(--primary-2);box-shadow:0 0 0 3px rgba(28,93,150,.16);}
+
+/* cards */
+.grid{display:grid;gap:20px;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c8d8e8;}
+.card .thumb{position:relative;background:#e8eef6;}
+.card .thumb img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .35s;}
+.card:hover .thumb img{transform:scale(1.04);}
+.badge{
+  position:absolute;top:10px;left:10px;background:rgba(12,33,56,.82);color:#eaf2fb;
+  font-size:.74rem;padding:4px 10px;border-radius:999px;backdrop-filter:blur(4px);
+}
+.badge.hot{background:rgba(232,112,42,.92);color:#20140c;}
+.card-body{padding:16px 16px 14px;display:flex;flex-direction:column;gap:8px;flex:1;}
+.card-body p{font-size:.9rem;color:var(--muted);margin:0;}
+.meta{display:flex;align-items:center;gap:10px;font-size:.8rem;color:var(--muted);margin-top:auto;padding-top:10px;border-top:1px dashed var(--line);}
+.meta .spacer{flex:1;}
+.icon-btn{
+  background:transparent;border:1px solid var(--line);border-radius:9px;
+  padding:5px 10px;font-size:.8rem;color:var(--ink-2);display:inline-flex;align-items:center;gap:5px;
+  transition:all .18s;
+}
+.icon-btn:hover{border-color:var(--primary-2);color:var(--primary);background:#f2f7fc;}
+.icon-btn.liked{background:#fff3ea;border-color:#f0b48a;color:#c4531a;}
+.icon-btn.saved{background:#eef6ff;border-color:#a8c8e8;color:var(--primary-2);}
+.icon-btn:focus-visible{outline:2px solid var(--primary-2);outline-offset:2px;}
+
+/* feature columns */
+.feature-grid{display:grid;gap:22px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));}
+.feature{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px;
+  transition:box-shadow .2s,transform .2s;
+}
+.feature:hover{box-shadow:var(--shadow);transform:translateY(-3px);}
+.feature .ico{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;font-size:1.25rem;
+  background:linear-gradient(135deg,#e8f1fa,#d6e6f6);color:var(--primary);margin-bottom:14px;
+}
+.feature p{color:var(--ink-2);font-size:.93rem;margin:0;}
+
+/* article */
+.article-grid{display:grid;grid-template-columns:1.6fr 1fr;gap:32px;align-items:start;}
+.prose p{color:var(--ink-2);margin:0 0 16px;}
+.prose h3{margin-top:26px;}
+.side-list{display:flex;flex-direction:column;gap:16px;}
+.side-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:16px;
+  display:flex;gap:12px;transition:box-shadow .2s;
+}
+.side-item:hover{box-shadow:var(--shadow);}
+.side-item img{width:96px;height:64px;object-fit:cover;border-radius:9px;flex:0 0 auto;}
+.side-item h4{font-size:.94rem;margin:0 0 4px;color:var(--primary);}
+.side-item p{font-size:.82rem;color:var(--muted);margin:0;}
+@media (max-width:860px){.article-grid{grid-template-columns:1fr;}}
+
+/* FAQ */
+.faq{display:flex;flex-direction:column;gap:12px;max-width:900px;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:16px 18px;
+  font-weight:700;color:var(--primary);display:flex;justify-content:space-between;gap:14px;align-items:center;
+  font-size:.98rem;
+}
+.faq-q .plus{color:var(--accent);font-size:1.2rem;transition:transform .2s;flex:0 0 auto;}
+.faq-item.open .faq-q .plus{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 18px;}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:16px;}
+.faq-a p{margin:0;color:var(--ink-2);font-size:.92rem;}
+.faq-q:focus-visible{outline:2px solid var(--primary-2);outline-offset:-2px;}
+
+/* CTA */
+.cta{
+  background:linear-gradient(140deg,#12395f,#1c5d96);color:#eaf2fb;
+  border-radius:20px;padding:40px 32px;display:flex;flex-wrap:wrap;gap:20px;
+  align-items:center;justify-content:space-between;
+}
+.cta h2{color:#fff;margin:0 0 8px;}
+.cta p{margin:0;color:#c7d9ec;font-size:.95rem;max-width:48em;}
+
+/* footer */
+.site-footer{background:#0c2138;color:#a9bed4;padding:48px 0 26px;margin-top:0;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:28px;}
+.site-footer h4{color:#eaf2fb;font-size:.95rem;margin:0 0 12px;}
+.site-footer a{font-size:.88rem;color:#a9bed4;transition:color .18s;}
+.site-footer a:hover{color:#ffb37a;}
+.site-footer li{margin-bottom:8px;}
+.site-footer p{font-size:.88rem;margin:0 0 12px;}
+.copyright{border-top:1px solid rgba(255,255,255,.12);margin-top:32px;padding-top:18px;font-size:.82rem;color:#89a1b9;display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;}
+@media (max-width:860px){.footer-grid{grid-template-columns:1fr 1fr;}}
+@media (max-width:520px){.footer-grid{grid-template-columns:1fr;}}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:#0f1c2b;color:#fff;padding:11px 20px;border-radius:11px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:120;
+  box-shadow:0 10px 30px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(12,33,56,.55);display:none;place-items:center;
+  z-index:110;padding:20px;
+}
+.modal-mask.show{display:grid;}
+.modal{
+  background:#fff;border-radius:16px;max-width:460px;width:100%;padding:26px;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);
+}
+.modal h3{margin:0 0 10px;}
+.modal p{color:var(--ink-2);font-size:.92rem;margin:0 0 18px;}
+.modal-actions{display:flex;gap:10px;justify-content:flex-end;}
+.btn-sm{padding:9px 18px;border-radius:10px;font-size:.88rem;font-weight:700;border:1px solid var(--line);background:#fff;color:var(--ink-2);}
+.btn-sm.primary{background:var(--primary);color:#fff;border-color:var(--primary);}
+.top-btn{
+  position:fixed;right:18px;bottom:24px;width:44px;height:44px;border-radius:50%;
+  background:var(--primary);color:#fff;border:none;font-size:1.1rem;display:grid;place-items:center;
+  box-shadow:0 8px 22px rgba(18,57,95,.35);opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;z-index:80;
+}
+.top-btn.show{opacity:1;pointer-events:auto;}
+.top-btn:hover{transform:translateY(-3px);}
+.top-btn:focus-visible{outline:2px solid #ffb37a;outline-offset:3px;}
+.empty-tip{
+  display:none;text-align:center;color:var(--muted);padding:34px 0;font-size:.93rem;
+}
+.empty-tip.show{display:block;}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="#top" class="logo" aria-label="亮剑星云影院首页">
+      <span class="logo-mark" aria-hidden="true">亮</span>
+      <span>亮剑星云影院</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">
+      ☰ 菜单
+    </button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#top">首页</a>
+      <a href="#library">精选片库</a>
+      <a href="#features">观影亮点</a>
+      <a href="#guide">观影指南</a>
+      <a href="#stories">观影资讯</a>
+      <a href="#faq">常见问题</a>
+      <a href="#join">加入我们</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">Liangjian Xingyun Cinema</span>
+        <h1 id="hero-title">亮剑星云影院，把<em>家庭影院</em>搬进每一次夜晚</h1>
+        <p class="lead">亮剑星云影院专注于高清影视点播与稳定流畅的播放体验。从院线大片到经典剧集，从纪实影像到亲子动画，我们以清晰画质、私密片库与贴心推荐，让居家观影也成为一场值得期待的仪式。</p>
+        <div class="hero-actions">
+          <a href="#library" class="btn btn-primary">浏览精选片库</a>
+          <a href="#guide" class="btn btn-ghost">了解观影方式</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>12,600+</b><span>高清片源</span></div>
+          <div><b>4K / HDR</b><span>画质规格</span></div>
+          <div><b>99.6%</b><span>播放稳定率</span></div>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70"
+             alt="影厅里的观众正在观看亮剑星云影院播放的高清影片" loading="lazy" decoding="async">
+        <figcaption>客厅、卧室、旅宿房间，亮剑星云影院让屏幕成为故事的入口。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Library -->
+  <section id="library" aria-labelledby="library-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Film Library</span>
+        <h2 id="library-title">亮剑星云影院精选片库</h2>
+        <p>按题材标签快速筛选，或在搜索框输入关键词即时查找。每一部收录作品都经过清晰度与字幕校验，保证在亮剑星云影院中稳定播放。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" id="chips" role="group" aria-label="题材筛选">
+          <button class="chip active" data-filter="all">全部</button>
+          <button class="chip" data-filter="movie">院线大片</button>
+          <button class="chip" data-filter="series">经典剧集</button>
+          <button class="chip" data-filter="doc">纪实影像</button>
+          <button class="chip" data-filter="kids">亲子动画</button>
+        </div>
+        <div class="search-box">
+          <label class="sr-only" for="searchInput">搜索片名或题材</label>
+          <input type="search" id="searchInput" placeholder="搜索片名、题材、导演…" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="grid" id="cardGrid">
+        <article class="card" data-cat="movie" data-key="星云航迹 科幻 太空 冒险">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1446776877081-d282a0f896e2?auto=format&fit=crop&w=800&q=70"
+                 alt="星云航迹影片中的浩瀚星空与飞船航迹" loading="lazy" decoding="async">
+            <span class="badge hot">热门</span>
+          </div>
+          <div class="card-body">
+            <h3>星云航迹</h3>
+            <p>一支勘探队穿越恒星带，在失联七年的信号里找回初衷。亮剑星云影院提供4K修复版。</p>
+            <div class="meta">
+              <span>科幻冒险</span><span class="spacer"></span>
+              <button class="icon-btn like-btn" data-count="328">♡ 328</button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="series" data-key="长夜灯火 剧集 群像 城市">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=70"
+                 alt="长夜灯火剧照中城市夜晚的街道与灯光" loading="lazy" decoding="async">
+            <span class="badge">独播</span>
+          </div>
+          <div class="card-body">
+            <h3>长夜灯火</h3>
+            <p>六条并行的城市故事线，在午夜电台里交汇。全集六十集，支持断点续播。</p>
+            <div class="meta">
+              <span>现实主义</span><span class="spacer"></span>
+              <button class="icon-btn like-btn" data-count="214">♡ 214</button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="doc" data-key="海岸线之外 纪录片 自然 海洋">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=70"
+                 alt="海岸线之外纪录片拍摄的沙滩与海岸风光" loading="lazy" decoding="async">
+            <span class="badge">4K</span>
+          </div>
+          <div class="card-body">
+            <h3>海岸线之外</h3>
+            <p>十二集自然纪实，追踪一条海岸线的四季变化与渔民生活，画面细腻。</p>
+            <div class="meta">
+              <span>自然纪实</span><span class="spacer"></span>
+              <button class="icon-btn like-btn" data-count="176">♡ 176</button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="kids" data-key="云端小火车 动画 亲子 冒险">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=800&q=70"
+                 alt="云端小火车动画中的云朵与童话天空场景" loading="lazy" decoding="async">
+            <span class="badge">亲子</span>
+          </div>
+          <div class="card-body">
+            <h3>云端小火车</h3>
+            <p>小火车沿着彩虹轨道出发，带孩子认识天气与季节，配普通话与粤语双音轨。</p>
+            <div class="meta">
+              <span>亲子动画</span><span class="spacer"></span>
+              <button class="icon-btn like-btn" data-count="402">♡ 402</button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="movie" data-key="铁轨上的雨 剧情 公路 人物">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1470240731273-7821a6eeb6bd?auto=format&fit=crop&w=800&q=70"
+                 alt="铁轨上的雨影片中延伸向远方的铁路线" loading="lazy" decoding="async">
+            <span class="badge">口碑</span>
+          </div>
+          <div class="card-body">
+            <h3>铁轨上的雨</h3>
+            <p>一位修表匠与一位售票员的漫长旅途，静水流深的公路剧情片。</p>
+            <div class="meta">
+              <span>文艺剧情</span><span class="spacer"></span>
+              <button class="icon-btn like-btn" data-count="139">♡ 139</button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="series" data-key="山间诊所 医疗 群像 剧集">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=800&q=70"
+                 alt="山间诊所剧集中乡村医疗站的工作场景" loading="lazy" decoding="async">
+            <span class="badge">连载</span>
+          </div>
+          <div class="card-body">
+            <h3>山间诊所</h3>
+            <p>一名年轻医生回到家乡卫生院，用四十个夜晚完成村民的健康档案。</p>
+            <div class="meta">
+              <span>医疗群像</span><span class="spacer"></span>
+              <button class="icon-btn like-btn" data-count="188">♡ 188</button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty-tip" id="emptyTip">没有匹配到片源，换个关键词试试，例如「科幻」「剧集」「动画」。</p>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section id="features" class="alt-bg" aria-labelledby="features-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Why Us</span>
+        <h2 id="features-title">亮剑星云影院的四个观影理由</h2>
+        <p>我们不追求堆砌数量，而把精力放在画质、稳定、界面与私密四个维度，让每一次打开都值得。</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature">
+          <div class="ico" aria-hidden="true">🎞</div>
+          <h3>清晰画质优先</h3>
+          <p>影片从收录环节就完成分辨率与码率双重校验，支持4K与HDR播放规格。家庭影院的大屏不必将就模糊，字幕与音轨也按年份版本逐一校准。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">⚡</div>
+          <h3>稳定而流畅</h3>
+          <p>调度系统会在播放前预判线路，10秒内完成首帧加载。网络波动时自动降级清晰度而不中断剧情，让你在亮剑星云影院的观影过程里少一分等待。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">🧭</div>
+          <h3>清晰的界面导航</h3>
+          <p>片库按题材、年代、地域三层组织，筛选结果即时呈现。没有冗余弹窗，也没有复杂跳转，寻找一部想看的片，通常不会超过三次点击。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">🔒</div>
+          <h3>重视私密体验</h3>
+          <p>观看记录仅保存在你的账户之下，不参与任何公开推荐。亮剑星云影院提供家长控制与观看时长提醒，全家共享一台设备也能各看各的。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Guide -->
+  <section id="guide" aria-labelledby="guide-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Watching Guide</span>
+        <h2 id="guide-title">家庭影院观影指南</h2>
+        <p>从设备到片单，从时间安排到声音设置，一份关于如何在亮剑星云影院获得更好体验的实用说明。</p>
+      </div>
+      <div class="article-grid">
+        <div class="prose">
+          <h3>一、先确定屏幕，再考虑片单</h3>
+          <p>家庭影院的核心不是设备清单，而是屏幕与观看距离的关系。四十二英寸的电视在一米八的客厅里已经足够舒服，过大的屏幕反而会让眼睛频繁转动，削弱沉浸感。把沙发与屏幕之间的距离量好，再决定分辨率：距离较近时，4K能带来明显细节提升；距离较远时，画质的稳定性比像素数量更重要。</p>
+          <h3>二、声音决定停留时长</h3>
+          <p>很多观众会在看到第三十分钟时起身喝水、看手机，原因通常不是剧情，而是声音。把音量调到语言对白清晰、背景音乐不压过台词的位置，再关掉房间里的其他干扰音源，观影的连续性会明显提升。亮剑星云影院提供多轨字幕与音轨切换，遇到方言对白时不必反复倒回。</p>
+          <h3>三、用片单代替漫无目的的翻找</h3>
+          <p>睡前打开屏幕，最耗时间的往往是选择。建议提前建立两个片单：一个给长片，留到周末；一个给剧集，用于工作日的夜晚。亮剑星云影院的收藏功能会把选中的作品固定下来，避免在推荐流里反复徘徊。周末看大片、工作日晚之间看两集剧，是许多家庭被反复验证的节奏。</p>
+          <h3>四、给孩子与长辈的观影设置</h3>
+          <p>孩子的注意力周期较短，动画片优先选择单集在二十分钟以内的作品；长辈则更在意字幕大小与声音清晰度，界面上的字号放大与高对比模式可以提前打开。家庭影院不该只服务一个人，合适的设置能让客厅真正成为共享空间。</p>
+          <h3>五、观影之后的十分钟</h3>
+          <p>看完一部好片，最珍贵的十分钟是聊天。是什么让结局成立、哪一场戏最想重看、哪句台词值得记下来——这些讨论往往比影片本身留存更久。亮剑星云影院的片库详情页会提供主创与背景信息，恰好可以作为对话的引子。</p>
+        </div>
+        <aside class="side-list" aria-label="相关观影推荐">
+          <div class="side-item">
+            <img src="https://images.unsplash.com/photo-1594909122845-11baa439b7bf?auto=format&fit=crop&w=400&q=70"
+                 alt="客厅里的电视与沙发组成的家庭影院布置" loading="lazy" decoding="async">
+            <div>
+              <h4>客厅布光建议</h4>
+              <p>侧后方弱光比全黑更护眼，也更容易看清暗部细节。</p>
+            </div>
+          </div>
+          <div class="side-item">
+            <img src="https://images.unsplash.com/photo-1595769816263-9b910be24d5f?auto=format&fit=crop&w=400&q=70"
+                 alt="影院座椅与屏幕前的观众背影" loading="lazy" decoding="async">
+            <div>
+              <h4>音量与对白平衡</h4>
+              <p>把对白音量设为人声清晰，再微调低频，是最稳妥的起点。</p>
+            </div>
+          </div>
+          <div class="side-item">
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=400&q=70"
+                 alt="夜晚城市街头的灯光与行人" loading="lazy" decoding="async">
+            <div>
+              <h4>工作日的短剧节奏</h4>
+              <p>每晚两集、二十天完结，是不少观众坚持下来的追剧方式。</p>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stories -->
+  <section id="stories" class="alt-bg" aria-labelledby="stories-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">News & Notes</span>
+        <h2 id="stories-title">亮剑星云影院观影资讯</h2>
+        <p>片库更新、版权引进与观影活动的近期动态，帮你规划接下来想看的内容。</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature">
+          <div class="ico" aria-hidden="true">📡</div>
+          <h3>十二月片库扩展</h3>
+          <p>亮剑星云影院本月新增自然纪实与科幻两个专题，共上架一百八十余部高清作品，其中含十二部4K修复版。修复版重制了色彩与字幕，老片在新屏幕上依然有魅力。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">🎬</div>
+          <h3>经典剧集逐年代回看</h3>
+          <p>按年代整理的经典剧集专区上线，从八十年代的乡村叙事到近年的都市群像，帮助观众理解剧集如何记录生活变化。每个年代都附有简短背景说明。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">🏠</div>
+          <h3>周末影院夜计划</h3>
+          <p>每月第二个周末，亮剑星云影院会推荐一份三十分钟导览加一部正片的组合片单，让家庭观影有计划可循，也避免临时翻找时的犹豫。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">🎧</div>
+          <h3>多音轨与字幕升级</h3>
+          <p>本轮升级补齐了部分老片的原声轨与中文字幕，误差时间修正至0.2秒内。对白与画面不再错位，是对观影最基本的尊重。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faq-title">关于亮剑星云影院的常见问题</h2>
+        <p>点击问题查看解答。若没有找到想了解的答案，可通过页脚的联系方式反馈。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">亮剑星云影院支持哪些设备播放？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>支持主流智能电视、投影设备、平板与手机浏览器，也可在桌面端全屏观看。画面会随屏幕宽度自适应，投屏时按设备能力自动选择合适清晰度。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">播放卡顿或画质下降怎么办？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>先检查同一网络下是否有其他设备在下载大文件。若网络受限，页面会自动降低清晰度以保持连续播放；也可在播放器设置中手动切换线路，通常能解决大部分卡顿。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">观看记录会被其他人看到吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>观看记录仅归属于当前账户，不参与公开推荐，也不会出现在共享设备外的任何地方。开启家长控制后，儿童模式下只展示已筛选的亲子内容。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">片库多久更新一次？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>常规每周上架一批新片，月度汇总一专题。纪实与动画类内容更新频率更高，热门剧集在播出期间会逐集跟进，并以清晰度校验后再放出。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何收藏喜欢的影片？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>在任意影片卡片上点击「收藏」按钮即可加入片单，收藏状态会即时变化并保存在账户下，之后可在个人中心一键调出，随时继续未看完的内容。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Join / CTA -->
+  <section id="join" aria-labelledby="join-title">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2 id="join-title">把下一个夜晚留给一部好片</h2>
+          <p>注册亮剑星云影院账户，即可建立属于自己的片单、保存观看进度，并接收与口味匹配的专题更新提醒。家庭影院的门，随时为你打开。</p>
+        </div>
+        <div class="hero-actions">
+          <button class="btn btn-primary" id="openModal">立即加入</button>
+          <button class="btn btn-ghost" id="copyLink" style="border-color:rgba(255,255,255,.45)">复制页面链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>亮剑星云影院</h4>
+        <p>专注高清影视点播与家庭影院观影体验，以稳定播放、清晰画质与克制的界面设计，陪伴每一次打开屏幕的时刻。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#library">精选片库</a></li>
+          <li><a href="#features">观影亮点</a></li>
+          <li><a href="#guide">观影指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容专题</h4>
+        <ul>
+          <li><a href="#stories">观影资讯</a></li>
+          <li><a href="#library">科幻冒险</a></li>
+          <li><a href="#library">自然纪实</a></li>
+          <li><a href="#library">亲子动画</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与反馈</h4>
+        <ul>
+          <li><a href="#join">内容合作</a></li>
+          <li><a href="#faq">使用帮助</a></li>
+          <li><a href="#top">返回首页</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 亮剑星云影院 · 高清影视在线观影平台</span>
+      <span>页面内容仅供产品说明与体验展示</span>
+    </div>
+  </div>
+</footer>
+
+<button class="top-btn" id="topBtn" aria-label="回到顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">加入亮剑星云影院</h3>
+    <p>填写邮箱即可创建账户，建立个人片单、保存观看进度，并接收与口味匹配的专题更新提醒。</p>
+    <div class="modal-actions">
+      <button class="btn-sm" id="modalClose">稍后再说</button>
+      <button class="btn-sm primary" id="modalConfirm">确认加入</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 标签筛选 + 搜索过滤 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#cardGrid .card');
+  var searchInput = document.getElementById('searchInput');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var key = (card.getAttribute('data-key') + ' ' + card.textContent).toLowerCase();
+      var matchCat = (activeFilter === 'all' || cat === activeFilter);
+      var matchKw = (kw === '' || key.indexOf(kw) !== -1);
+      var show = matchCat && matchKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+      showToast('已切换至「' + chip.textContent + '」');
+    });
+  });
+
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var num = liked ? base + 1 : base;
+      btn.textContent = (liked ? '♥ ' : '♡ ') + num;
+      showToast(liked ? '已点赞，感谢支持' : '已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入个人片单' : '已从片单移除');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+  });
+
+  /* 弹窗 */
+  var mask = document.getElementById('modalMask');
+  document.getElementById('openModal').addEventListener('click', function(){
+    mask.classList.add('show');
+  });
+  document.getElementById('modalClose').addEventListener('click', function(){
+    mask.classList.remove('show');
+  });
+  document.getElementById('modalConfirm').addEventListener('click', function(){
+    mask.classList.remove('show');
+    showToast('欢迎加入亮剑星云影院，片单功能已开启');
+  });
+  mask.addEventListener('click', function(e){
+    if(e.target === mask) mask.classList.remove('show');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') mask.classList.remove('show');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏');
+    }
+  });
+
+  /* 回到顶部 */
+  var topBtn = document.getElementById('topBtn');
+  window.addEventListener('scroll', function(){
+    topBtn.classList.toggle('show', window.scrollY > 500);
+  });
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "亮剑星云影院",
+  "alternateName": "亮剑星云影院高清影视在线",
+  "url": "https://www.liangjianxingyun.example/",
+  "description": "亮剑星云影院是专注高清影视播放的平台，提供院线大片、经典剧集与纪录片，畅享家庭影院观影体验。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "亮剑星云影院"
+  }
+}
+</script>
+
+</body>
+</html>
